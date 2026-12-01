@@ -37,12 +37,12 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 
   <div class="research-card">
-    <h4>🚀 2. Spatial Intelligence <span class="amp">&amp;</span> World Models</h4>
-    <p><i>How can AI models learn and reason about the spatial and physical structure of the world?</i></p>
+    <h4>🚀 2. Embodied AI (Spatial <span class="amp">&amp;</span> Physical Intelligence)</h4>
+    <p><i>How can AI models learn and reason about the spatial and physical structure of the world and act in it?</i></p>
     <ul>
-      <li><b>Spatial and Physical Reasoning:</b> Study directional relations, metric scale, and physical constraints in vision-language models.</li>
+      <li><b>Spatial and Physical Reasoning:</b> Test directional relations, metric scale, and geographic fidelity in vision-language and generative models with controlled benchmarks.</li>
       <li><b>World Models:</b> Examine which physical properties predictive representations recover and which remain unidentifiable.</li>
-      <li><b>Model Evaluation:</b> Test spatial reasoning and geographic fidelity with controlled benchmarks.</li>
+      <li><b>Embodied Policies:</b> Study what vision-language-action policies learn from demonstrations and reinforcement learning, and how inference delay affects their control.</li>
     </ul>
   </div>
 
@@ -73,6 +73,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class="news-scroll" markdown="1">
 
+- *2026.12*: 🎉 Our paper Failure Has a Footprint was accepted to the ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
 - *2026.10*: 🎉 Received the NeurIPS 2026 Financial Assistance Award.
 - *2026.09*: 🎉 My paper [GeoFidelity-Bench](https://arxiv.org/abs/2606.23669) was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
 - *2026.07*: 🎉 Our paper [CREG](https://arxiv.org/abs/2603.20475) was accepted by the 9th Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2026).
@@ -222,7 +223,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   <button type="button" class="pub-pill" data-filter="robotic" aria-pressed="false">🤖 Robotic Urbanization<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="twins" aria-pressed="false">🏙️ Urban Digital Twins<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="sensing" aria-pressed="false">🎨 Spatiotemporal Analysis &amp; Social Sensing<span class="pub-pill__n"></span></button>
-  <button type="button" class="pub-pill" data-filter="spatial" aria-pressed="false">🚀 Spatial Intelligence &amp; World Models<span class="pub-pill__n"></span></button>
+  <button type="button" class="pub-pill" data-filter="spatial" aria-pressed="false">🚀 Embodied AI (Spatial &amp; Physical Intelligence)<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="others" aria-pressed="false">✦ AI Systems &amp; Multimodal Learning<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="all" aria-pressed="false">All<span class="pub-pill__n"></span></button>
 </div>
@@ -230,25 +231,20 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <div class="pub-group">
 <h3 class="pub-group__title">Peer-Reviewed</h3>
 
-<div class='paper-box paper-box--lead' data-tags="twins robotic highlight">
+<div class='paper-box paper-box--lead' data-tags="robotic highlight">
   <div class='paper-box-image'>
-    <div><img src='images/5.jpg' alt="UrbanVGGT" width="100%"></div>
+    <div><img src='images/failure-footprint.png' alt="Terminal pose of a failed sidewalk robot evaluated against clear-width and accessibility-feature criteria" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">UrbanVGGT: Scalable Sidewalk Width Estimation from Street View Images</div>
+    <div class="paper-title">Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space</div>
     <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, Fan Zhang</span>
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, Tim Guangyu Wu, Diyu Zheng, ChengHe Guan</span>
     </div>
     <div class="paper-venue">
-      XXV ISPRS Congress, 2026.
-    </div>
-    <div class="paper-links">
-      <a class="paper-link" href="https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-559-2026">DOI</a>
-      <a class="paper-link" href="https://arxiv.org/abs/2603.22531">arXiv</a>
-      <a class="paper-link" href="/assets/poster.pdf">Poster</a>
+      ACM/IEEE International Conference on Human-Robot Interaction (HRI), 2027.
     </div>
     <div class="paper-desc">
-      A measurement pipeline that estimates metrically scaled sidewalk width from a single street-view image through VGGT-based 3D reconstruction, semantic segmentation, and adaptive ground-plane fitting, reaching 0.25 m MAE on a Washington D.C. benchmark.
+      Studies the sidewalk space occupied by failed delivery robots and its accessibility consequences. In 1,000 simulated failures on New York footways, an access-aware siting policy reduces failures below the ADA clear-width threshold from 55.7% to 18.8%.
     </div>
   </div>
 </div>
@@ -270,6 +266,29 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-desc">
       A benchmark spanning 112 street blocks in 25 cities across six continents evaluates how closely generated street views match their target locations. Across six open-weight models, street and neighborhood names improve geographic fidelity, while adding raw GPS coordinates yields small, uneven gains. CLIP text-image alignment provides little information about block-level geographic fidelity.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box paper-box--lead' data-tags="twins robotic highlight">
+  <div class='paper-box-image'>
+    <div><img src='images/5.jpg' alt="UrbanVGGT" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">UrbanVGGT: Scalable Sidewalk Width Estimation from Street View Images</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, Fan Zhang</span>
+    </div>
+    <div class="paper-venue">
+      XXV ISPRS Congress, 2026.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-559-2026">DOI</a>
+      <a class="paper-link" href="https://arxiv.org/abs/2603.22531">arXiv</a>
+      <a class="paper-link" href="/assets/poster.pdf">Poster</a>
+    </div>
+    <div class="paper-desc">
+      A measurement pipeline that estimates metrically scaled sidewalk width from a single street-view image through VGGT-based 3D reconstruction, semantic segmentation, and adaptive ground-plane fitting, reaching 0.25 m MAE on a Washington D.C. benchmark.
     </div>
   </div>
 </div>
@@ -387,20 +406,56 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <div class="pub-group">
 <h3 class="pub-group__title">Preprints &amp; Under Review</h3>
 
-<div class='paper-box paper-box--lead' data-tags="robotic highlight">
+<div class='paper-box' data-tags="twins others">
   <div class='paper-box-image'>
-    <div><img src='images/failure-footprint.png' alt="Terminal pose of a failed sidewalk robot evaluated against clear-width and accessibility-feature criteria" width="100%"></div>
+    <div><img src='images/zoning-as-code.png' alt="Official records and the amended Zoning Resolution encoded as executable screens, the evidence ladder of model conditions, and the housing-capacity replay" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space</div>
+    <div class="paper-title">Zoning as Code: An Audited Executable-Evidence Benchmark for Language Models on Parcel-Level Land-Use Law</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Submitted to HRI 2027.
+      Under review at the AAAI 2027 AI for Social Impact Track.
     </div>
     <div class="paper-desc">
-      Studies the sidewalk space occupied by failed delivery robots and its accessibility consequences. In 1,000 simulated failures on New York footways, an access-aware siting policy reduces failures below the ADA clear-width threshold from 55.7% to 18.8%.
+      A benchmark of parcel-level zoning questions on real New York City parcels, with reference answers computed by executable screens that encode the Zoning Resolution as amended in December 2024. Without retrieval, models often return pre-reform statute values, and replaying these closed-book answers through a housing-capacity screen changes the estimated capacity by up to 73%.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/capability-freshness.png' alt="One 600 ms wait in LIBERO, three rules for using the wait before a new action chunk takes over, and success against charged latency" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Measuring the Capability-Freshness Exchange Rate in Closed-Loop Vision-Language-Action Control</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Under review at RSS 2027.
+    </div>
+    <div class="paper-desc">
+      Defines the capability-freshness exchange rate, the latency a vision-language-action policy additionally tolerates per millisecond of added inference, and measures it in closed loop on LIBERO with SmolVLA, π<sub>0</sub> and π<sub>0.5</sub> checkpoints over 4,116 episodes. A π<sub>0.5</sub> checkpoint fine-tuned on all LIBERO demonstrations repays its extra inference more than twice over in tolerated latency, while the same architecture fine-tuned on 40 demonstrations repays less than it costs.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/vla-rl-finetuning.png' alt="Continuations of the base and PPO-tuned policies from a saved LIBERO state, and per-state success rates of both policies on LIBERO-Spatial" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Does RL Fine-Tuning Expand What Vision-Language-Action Policies Can Do?</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Under review at CVPR 2027.
+    </div>
+    <div class="paper-desc">
+      Compares base and RL-tuned checkpoints of π<sub>0</sub>, GR00T N1.5 and OpenVLA-OFT state by state on LIBERO and ManiSkill3, including runs restored from intermediate states of failed base-policy episodes. The RL-tuned policies reliably solve initial states on which every attempt of the base policy fails, and these states account for a large share of the gain when the base policy leaves many states unsolved.
     </div>
   </div>
 </div>
@@ -415,31 +470,13 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Submitted to ICRA 2027.
+      Under review at ICRA 2027.
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://arxiv.org/abs/2609.21838">arXiv</a>
     </div>
     <div class="paper-desc">
       Replays identical physical episodes under different synthetic pedestrian-profile distributions to test whether robot navigation strategies keep their relative ranking. Across eight population conditions and 7,488 matched runs, changing pedestrian time pressure reverses 22.4% of mean pedestrian-delay orderings, compared with 8.6% of robot travel-time orderings.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="robotic">
-  <div class='paper-box-image'>
-    <div><img src='images/hri-design-response.png' alt="Evidence needed to compare model-predicted and observed human responses to robot actions in public HRI releases" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">From Robot Actions to Human Responses: What Can Public HRI Data Support?</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Submitted to HRI 2027.
-    </div>
-    <div class="paper-desc">
-      Introduces Design × Response, an evaluation method that compares the model-predicted response change between robot actions with the observed human-response change for the same action pair, response, and population. Applied to seven public HRI releases, it shows that temporal specificity, action comparability, and population alignment provide independent evidence about whether a release can support model–empirical agreement.
     </div>
   </div>
 </div>
@@ -454,7 +491,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Submitted to ICLR 2027.
+      Under review at ICLR 2027.
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://tantansir.github.io/latent-world-model-identifiability/">Project Page</a>
@@ -466,45 +503,23 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="spatial">
-  <div class='paper-box-image'>
-    <div><video class="paper-media" data-src="images/physical-language.mp4" poster="images/physical-language.png" muted loop playsinline preload="none" aria-label="A probe sweeping a textured surface while audio and acceleration particle streams converge into the frozen response chart"></video></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Beyond Multimodal Alignment: Certifying Physical Language through Response Substitution and Ordered Execution</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Submitted to ICLR 2027.
-    </div>
-    <div class="paper-links">
-      <a class="paper-link" href="https://tantansir.github.io/multimodal-physical-language/">Project Page</a>
-      <a class="paper-link" href="https://arxiv.org/abs/2608.19492">arXiv</a>
-    </div>
-    <div class="paper-desc">
-      Defines physical meaning through responses to controlled interventions and introduces a certificate for testing whether sensor mappings preserve that meaning across unseen entities. On Cluster Haptic, same-surface response distances are 4.5× smaller than wrong-surface distances across all 19 test surfaces.
-    </div>
-  </div>
-</div>
-
 <div class='paper-box' data-tags="others">
   <div class='paper-box-image'>
     <div><img src='images/Pruning.png' alt="Token pruning calibration" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">When Does Visual Token Pruning Improve Calibration? The Role of Evidence Coverage in MLLMs</div>
+    <div class="paper-title">Confidence under Visual Token Pruning: Removed Evidence and Risk-Controlled Token Budgets for MLLMs</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Preprint.
+      Under review at CVPR 2027.
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://arxiv.org/abs/2604.12035">arXiv</a>
     </div>
     <div class="paper-desc">
-      For multimodal LLM confidence, the selection rule matters more than the token budget: coverage-based pruning cuts expected calibration error on POPE with LLaVA-1.5 while holding accuracy, and the kept-set coverage tracks accuracy but not confidence.
+      Studies how visual token pruning changes the confidence of multimodal LLMs. Errors concentrate on questions whose evidence the selector removed: when the queried object loses all of its tokens, accuracy drops from 59% to 17% while confidence stays at the unpruned level. A cascade that re-answers low-confidence questions with all tokens, with the threshold set by conformal risk control, needs about a third of the unpruned prefill tokens under coverage-based selection.
     </div>
   </div>
 </div>
@@ -514,7 +529,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <div><img src='images/metro.png' alt="Study area with the eight Qingdao Metro services and 172 stations" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">Institutional Workflows and the Observed Geography of Metro Lost-Property Records: Evidence from Qingdao</div>
+    <div class="paper-title">Spatial Attribution in Urban Administrative Records: Evidence from Metro Lost Property</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span>
     </div>
@@ -576,6 +591,64 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <div class="pub-group">
 <h3 class="pub-group__title">In Preparation</h3>
 
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/world-before-words.png' alt="Three kinds of experience built from robot episodes, the developmental histories that order them, one network trained on all three, and two tests of grounded language" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Learning the world before its words reduces the language needed for grounding</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Manuscript in preparation.
+    </div>
+    <div class="paper-desc">
+      Trains neural networks on real robot recordings and egocentric human video, varying only what they experience and when. World experience before words reduces the language needed for grounding severalfold, mostly for words naming objects and actions, and reading text after world experience removes this benefit by changing the learned representation.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">From Planner to Policy: A Survey of Large Language Models for Robot Control</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Manuscript in preparation.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/">Project Page</a>
+      <a class="paper-link" href="https://github.com/tantansir/llm-for-robot-control">GitHub</a>
+    </div>
+    <div class="paper-desc">
+      Reviews 221 systems from 2022 to October 2026 that use language models in robot control and organizes them by the action interface through which the model’s output enters the control stack. Of 54 representative systems, only half report a time measure and four report a monetary cost; the survey formulates the allocation of control authority as a constrained decision problem over success, latency, cost and risk.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/icl-physics.png' alt="A push demonstration with its action, goal and outcome, interventions that change the outcome or move the goal, and the responses of trained policies" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Do Embodied In-Context Learners Infer Physics from Demonstrations?</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Manuscript in preparation.
+    </div>
+    <div class="paper-desc">
+      Trains demonstration-conditioned robot policies on sliding and push-and-slide tasks with hidden friction and probes them with physically valid interventions, such as replaying demonstrated actions under other physics or moving the demonstrated goals. Transformers trained on successful demonstrations of the query task copy the demonstrated action and fail once the goal changes. Policies trained on other goals infer the physics partly from the demonstrator’s choice of action, and a small fraction of imperfect executions in the training contexts makes them read the outcomes.
+    </div>
+  </div>
+</div>
+
 <div class='paper-box paper-box--lead' data-tags="robotic highlight">
   <div class='paper-box-image'>
     <div><img src='images/roborow-framework.png' alt="RoboROW research framework: urban worlds and road users, executable right of way, and experiments and policy evidence" width="100%"></div>
@@ -590,24 +663,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-desc">
       A multi-agent co-simulation toolkit that translates robot right-of-way policies into spatial access, priority, motion, and safety rules across pedestrian, traffic, and robot simulators. It evaluates alternative spatial-allocation and priority policies under varying street geometry and pedestrian demand to estimate deployment-feasibility boundaries.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="robotic">
-  <div class='paper-box-image'>
-    <div><img src='images/roboticurban.jpg' alt="Framework for reviewing robotic urbanization in urban ground transportation systems: agents, spaces, and mechanisms" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Robotic Urbanization and the Transformation of Urban Ground Transportation Systems: An Updated Review</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-desc">
-      A systematic mapping review of 347 studies on robotic urbanization from 2017 to 2026. Road automation accounts for 88.5% of primary agent codes, while the Agent-Space-Mechanism-Outcome framework synthesizes how robots move through and interact with urban spaces and people.
     </div>
   </div>
 </div>
