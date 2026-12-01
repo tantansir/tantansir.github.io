@@ -244,7 +244,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       ACM/IEEE International Conference on Human-Robot Interaction (HRI), 2027.
     </div>
     <div class="paper-desc">
-      Studies the sidewalk space occupied by failed delivery robots and its accessibility consequences. In 1,000 simulated failures on New York footways, an access-aware siting policy reduces failures below the ADA clear-width threshold from 55.7% to 18.8%.
+      In 1,000 simulated robot failures on New York footways, access-aware siting reduces ADA clear-width conflicts from 55.7% to 18.8%.
     </div>
   </div>
 </div>
@@ -397,7 +397,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2606.19667">arXiv</a>
     </div>
     <div class="paper-desc">
-      A prompt-layer reordering method that rearranges retrieved evidence so overlapping passages share prefix-cache hits, cutting median time-to-first-token by 20–33% across three vLLM configurations without touching the serving engine or the evidence set.
+      Cuts median time-to-first-token by 20–33% across three vLLM setups.
     </div>
   </div>
 </div>
@@ -419,7 +419,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at the AAAI 2027 AI for Social Impact Track.
     </div>
     <div class="paper-desc">
-      A benchmark of parcel-level zoning questions on real New York City parcels, with reference answers computed by executable screens that encode the Zoning Resolution as amended in December 2024. Without retrieval, models often return pre-reform statute values, and replaying these closed-book answers through a housing-capacity screen changes the estimated capacity by up to 73%.
+      Closed-book answers shift estimated housing capacity by up to 73%.
     </div>
   </div>
 </div>
@@ -437,7 +437,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at RSS 2027.
     </div>
     <div class="paper-desc">
-      Defines the capability-freshness exchange rate, the latency a vision-language-action policy additionally tolerates per millisecond of added inference, and measures it in closed loop on LIBERO with SmolVLA, π<sub>0</sub> and π<sub>0.5</sub> checkpoints over 4,116 episodes. A π<sub>0.5</sub> checkpoint fine-tuned on all LIBERO demonstrations repays its extra inference more than twice over in tolerated latency, while the same architecture fine-tuned on 40 demonstrations repays less than it costs.
+      Fully fine-tuned π<sub>0.5</sub> repays its added inference more than twice over.
     </div>
   </div>
 </div>
@@ -455,7 +455,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at CVPR 2027.
     </div>
     <div class="paper-desc">
-      Compares base and RL-tuned checkpoints of π<sub>0</sub>, GR00T N1.5 and OpenVLA-OFT state by state on LIBERO and ManiSkill3, including runs restored from intermediate states of failed base-policy episodes. The RL-tuned policies reliably solve initial states on which every attempt of the base policy fails, and these states account for a large share of the gain when the base policy leaves many states unsolved.
+      RL-tuned policies reliably solve states their base policies never solve.
     </div>
   </div>
 </div>
@@ -519,7 +519,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2604.12035">arXiv</a>
     </div>
     <div class="paper-desc">
-      Studies how visual token pruning changes the confidence of multimodal LLMs. Errors concentrate on questions whose evidence the selector removed: when the queried object loses all of its tokens, accuracy drops from 59% to 17% while confidence stays at the unpruned level. A cascade that re-answers low-confidence questions with all tokens, with the threshold set by conformal risk control, needs about a third of the unpruned prefill tokens under coverage-based selection.
+      When the queried object loses all its tokens, accuracy falls from 59% to 17% while confidence stays unchanged; a risk-controlled cascade with coverage-based selection needs about a third of the prefill tokens.
     </div>
   </div>
 </div>
@@ -540,7 +540,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7382978">SSRN</a>
     </div>
     <div class="paper-desc">
-      Examines 54,658 lost-property postings from the Qingdao Metro between July 2024 and July 2026 to ask where administrative records locate the events they describe. After accounting for station-area characteristics, terminal-only stations post at 8.76 times the rate of ordinary stations and terminal-plus-transfer stations at 21.15 times, consistent with recovery and attribution workflows shaping the observed geography.
+      In 54,658 Qingdao Metro postings, terminal and transfer stations have adjusted posting rates up to 21.15 times those of ordinary stations.
     </div>
   </div>
 </div>
@@ -582,7 +582,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2609.00658">arXiv</a>
     </div>
     <div class="paper-desc">
-      When every world-space quantity in a prompt is rescaled by a common factor, the correct metric answer changes by that factor, but eight vision-language models move only part of the way over four orders of magnitude. EquiSD uses this exact scaling relation as label-free supervision and raises a 3B model’s median response slope from 0.66 to 0.94 with one query per training video.
+      Raises a 3B model’s median response slope from 0.66 to 0.94.
     </div>
   </div>
 </div>
@@ -626,7 +626,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://github.com/tantansir/llm-for-robot-control">GitHub</a>
     </div>
     <div class="paper-desc">
-      Reviews 221 systems from 2022 to October 2026 that use language models in robot control and organizes them by the action interface through which the model’s output enters the control stack. Of 54 representative systems, only half report a time measure and four report a monetary cost; the survey formulates the allocation of control authority as a constrained decision problem over success, latency, cost and risk.
+      Organizes 221 systems from 2022 to 2026 by the action interface through which model output enters the robot control stack.
     </div>
   </div>
 </div>
@@ -644,7 +644,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      Trains demonstration-conditioned robot policies on sliding and push-and-slide tasks with hidden friction and probes them with physically valid interventions, such as replaying demonstrated actions under other physics or moving the demonstrated goals. Transformers trained on successful demonstrations of the query task copy the demonstrated action and fail once the goal changes. Policies trained on other goals infer the physics partly from the demonstrator’s choice of action, and a small fraction of imperfect executions in the training contexts makes them read the outcomes.
+      Policies copy demonstrated actions unless trained on other goals.
     </div>
   </div>
 </div>
