@@ -244,7 +244,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
     </div>
     <div class="paper-desc">
-      In 1,000 simulated robot failures on New York footways, access-aware siting reduces ADA clear-width conflicts from 55.7% to 18.8%.
+      Pedestrian access around a failed sidewalk robot depends on its residual mobility, sidewalk space, and institutional restoration; 28.0% of New York’s sidewalk network has no compliant stopping spot.
     </div>
   </div>
 </div>
@@ -332,7 +332,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="/assets/ICUI2025.pptx">Slides</a>
     </div>
     <div class="paper-desc">
-      A multimodal framework for reading tourist perception in historic Shanghai quarters, combining image segmentation, color theme analysis, and sentiment mining into four-dimensional satisfaction scores.
+      Social media photos from 12 historic Shanghai quarters foreground key streetscape elements and differ in color from street views, indicating a perception–reality gap that varies by quarter.
     </div>
   </div>
 </div>
@@ -376,7 +376,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2603.20475">arXiv</a>
     </div>
     <div class="paper-desc">
-      A training-free diagnostic that maps vision-language model attributions onto a compass graph, measuring whether the evidence a model attends to aligns with the queried spatial direction. Higher accuracy does not imply better directional structure.
+      Tests whether VLM attribution evidence follows the queried direction; higher accuracy does not reliably bring better alignment.
     </div>
   </div>
 </div>
@@ -397,7 +397,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2606.19667">arXiv</a>
     </div>
     <div class="paper-desc">
-      Cuts median time-to-first-token by 20–33% across three vLLM setups.
+      Reordering evidence for prefix-cache reuse cuts TTFT by 20–33%.
     </div>
   </div>
 </div>
@@ -419,7 +419,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at the AAAI 2027 AI for Social Impact Track.
     </div>
     <div class="paper-desc">
-      Closed-book answers shift estimated housing capacity by up to 73%.
+      LLMs misapply retrieved zoning law unless the rules are executable.
     </div>
   </div>
 </div>
@@ -437,7 +437,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at RSS 2027.
     </div>
     <div class="paper-desc">
-      Fully fine-tuned π<sub>0.5</sub> repays its added inference more than twice over.
+      The latency a VLA policy tolerates per ms of added inference.
     </div>
   </div>
 </div>
@@ -486,7 +486,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <div><video class="paper-media" data-src="images/worldmodel.mp4" poster="images/worldmodel.png" muted loop playsinline preload="none" aria-label="Six PokeWorld episodes spanning the observability spectrum: low and high drag, light and heavy mass, soft and stiff contact"></video></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">What Can Latent World Models Know? Physical Parameter Identifiability in Multimodal Predictive Representations</div>
+    <div class="paper-title">What Can Latent World Models Know? Physical Information in Multimodal Predictive Representations</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
@@ -498,7 +498,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2607.27017">arXiv</a>
     </div>
     <div class="paper-desc">
-      Asks which physical parameters a latent world model actually recovers in its predictive representation, and which stay structurally unidentifiable however well the model predicts.
+      In PokeWorld, objects look identical but differ in mass, drag and contact stiffness. Prediction targets and horizons shape which physical quantities world-model latents encode; stiffness becomes decodable when touch is predicted, not when touch is only an input.
     </div>
   </div>
 </div>
@@ -524,6 +524,48 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
+<div class='paper-box' data-tags="twins sensing">
+  <div class='paper-box-image'>
+    <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Seeing the City or Recognizing the Place? What Street-View Imagery Adds Beyond Existing Urban Data in VLM-Based Urban Sensing</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://arxiv.org/abs/2610.00031">arXiv</a>
+    </div>
+    <div class="paper-desc">
+      Existing urban data matched or beat street-view images for road damage, curb ramps, population and house price; images added value for building type, function and low-rise floor count.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="sensing twins">
+  <div class='paper-box-image'>
+    <div><img src='images/same-street-twice.png' alt="One Oakland Street View standpoint photographed over fifteen years, with model perception scores at each visit" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">You Cannot Photograph the Same Street Twice: Reliability Limits in Vision–Language Measurement of Urban Change</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://arxiv.org/abs/2609.00649">arXiv</a>
+    </div>
+    <div class="paper-desc">
+      Uses 4,648 repeat Google Street View pairs from 435 unchanged standpoints in five US cities. Re-photographing an unchanged street shifts its VLM perception score by two-thirds of the average difference between two streets in the same city, so scores can compare groups of streets but cannot identify individual streets that changed.
+    </div>
+  </div>
+</div>
+
 <div class='paper-box' data-tags="sensing">
   <div class='paper-box-image'>
     <div><img src='images/metro.png' alt="Study area with the eight Qingdao Metro services and 172 stations" width="100%"></div>
@@ -540,7 +582,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7382978">SSRN</a>
     </div>
     <div class="paper-desc">
-      In 54,658 Qingdao Metro postings, terminal and transfer stations have adjusted posting rates up to 21.15 times those of ordinary stations.
+      Records can locate a case where it was handled, not where it occurred: in 54,658 Qingdao Metro postings, terminal and transfer stations post at up to 21.15 times the adjusted rate of ordinary stations.
     </div>
   </div>
 </div>
@@ -561,7 +603,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2608.30964">arXiv</a>
     </div>
     <div class="paper-desc">
-      Tests predictive accuracy and neural alignment separately using EEG from 63 adults who rated 56 Berlin street scenes, across seventeen feature spaces. The best representation, DINOv2 ViT-B, reaches 29.6% of the noise-ceiling lower bound and a Gabor energy descriptor is indistinguishable from it, while the same embeddings predict held-out appraisal ratings at up to r = 0.87; the two measures do not track each other across models.
+      Compares seventeen feature spaces with EEG recorded while 63 adults viewed 56 Berlin street scenes. Pretrained embeddings predict held-out appraisal ratings well, yet predictive accuracy and neural alignment are not reliably related across models, and an oriented-edge-energy descriptor reaches the level of most pretrained models.
     </div>
   </div>
 </div>
@@ -582,7 +624,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2609.00658">arXiv</a>
     </div>
     <div class="paper-desc">
-      Raises a 3B model’s median response slope from 0.66 to 0.94.
+      VLMs underuse a given scale; label-free EquiSD mostly corrects this.
     </div>
   </div>
 </div>
@@ -626,7 +668,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://github.com/tantansir/llm-for-robot-control">GitHub</a>
     </div>
     <div class="paper-desc">
-      Organizes 221 systems from 2022 to 2026 by the action interface through which model output enters the robot control stack.
+      Organizes 221 systems from 2022 to 2026 by action interface and by how much of the robot’s motion the language model decides.
     </div>
   </div>
 </div>
@@ -662,7 +704,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      A multi-agent co-simulation toolkit that translates robot right-of-way policies into spatial access, priority, motion, and safety rules across pedestrian, traffic, and robot simulators. It evaluates alternative spatial-allocation and priority policies under varying street geometry and pedestrian demand to estimate deployment-feasibility boundaries.
+      Sidewalk right-of-way rules can shift waiting time from delivery robots to pedestrians. RoboROW, an agent-based model, measures delay and conflict exposure for six pedestrian groups, including wheelchair users and children, under nine space allocations and 14 priority rules.
     </div>
   </div>
 </div>
@@ -680,43 +722,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      Compares 21 delivery-robot regulations in China and the United States by whether robots are assigned to sidewalks, cycle lanes, or carriageways. Rule-based network analysis shows that the same 0.60 m robot completes 83% of sampled trips under Beijing’s carriageway rule but 33% under Pennsylvania’s sidewalk rule.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="twins sensing">
-  <div class='paper-box-image'>
-    <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Seeing the City or Recognizing the Place? What Street-View Imagery Adds Beyond Existing Urban Data in VLM Urban Sensing</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-desc">
-      Compares street-view imagery with existing urban data across seven attributes and three VLMs. Existing data matched or outperformed image-only models for road damage, curb ramps, and house price, while imagery added more value for building type, function, and low-rise floor count.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="sensing twins">
-  <div class='paper-box-image'>
-    <div><img src='images/same-street-twice.png' alt="One Oakland Street View standpoint photographed over fifteen years, with model perception scores at each visit" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">You Cannot Photograph the Same Street Twice: Reliability Limits in Vision–Language Measurement of Urban Change</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-desc">
-      Uses 4,648 consecutive-epoch Google Street View pairs from 435 standpoints in five US cities to measure how much a VLM perception score changes when the street itself does not. Re-photographing the same street moves a score by 0.80 points on average, equal to 66.5% of the difference between two streets in the same city, while aggregation over hundreds of pairs still recovers a coherent redevelopment signal.
+      Codes which street layer delivery-robot rules assign in 24 US states and 36 Chinese cities. On the same streets, the network permitted under road assignments reaches 97–100% of residents, against 1–6% in Chinese areas and 20–99% in US cities under sidewalk-only rules.
     </div>
   </div>
 </div>
