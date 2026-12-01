@@ -40,9 +40,9 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <h4>🚀 2. Embodied AI (Spatial <span class="amp">&amp;</span> Physical Intelligence)</h4>
     <p><i>How can AI models learn and reason about the spatial and physical structure of the world and act in it?</i></p>
     <ul>
-      <li><b>Spatial and Physical Reasoning:</b> Test directional relations, metric scale, and geographic fidelity in vision-language and generative models with controlled benchmarks.</li>
-      <li><b>World Models:</b> Examine which physical properties predictive representations recover and which remain unidentifiable.</li>
-      <li><b>Embodied Policies:</b> Study what vision-language-action policies learn from demonstrations and reinforcement learning, and how inference delay affects their control.</li>
+      <li><b>Spatial and Physical Reasoning:</b> Test directional relations, metric scale, and geographic fidelity in multimodal models.</li>
+      <li><b>World Models:</b> Examine which physical properties predictive representations recover.</li>
+      <li><b>Embodied Policies:</b> Study how vision-language-action policies learn and act under inference delay.</li>
     </ul>
   </div>
 
