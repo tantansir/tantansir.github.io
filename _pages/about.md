@@ -73,7 +73,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class="news-scroll" markdown="1">
 
-- *2026.12*: 🎉 Our paper Failure Has a Footprint was accepted to the ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
+- *2026.12*: 🎉 Our paper Failure Has a Footprint was accepted to the 22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
 - *2026.10*: 🎉 Received the NeurIPS 2026 Financial Assistance Award.
 - *2026.09*: 🎉 My paper [GeoFidelity-Bench](https://arxiv.org/abs/2606.23669) was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
 - *2026.07*: 🎉 Our paper [CREG](https://arxiv.org/abs/2603.20475) was accepted by the 9th Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2026).
@@ -241,7 +241,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, Tim Guangyu Wu, Diyu Zheng, ChengHe Guan</span>
     </div>
     <div class="paper-venue">
-      ACM/IEEE International Conference on Human-Robot Interaction (HRI), 2027.
+      22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
     </div>
     <div class="paper-desc">
       In 1,000 simulated robot failures on New York footways, access-aware siting reduces ADA clear-width conflicts from 55.7% to 18.8%.
