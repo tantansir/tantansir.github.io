@@ -406,24 +406,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <div class="pub-group">
 <h3 class="pub-group__title">Preprints &amp; Under Review</h3>
 
-<div class='paper-box' data-tags="twins others">
-  <div class='paper-box-image'>
-    <div><img src='images/zoning-as-code.png' alt="Official records and the amended Zoning Resolution encoded as executable screens, the evidence ladder of model conditions, and the housing-capacity replay" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Zoning as Code: An Audited Executable-Evidence Benchmark for Language Models on Parcel-Level Land-Use Law</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Under review at the AAAI 2027 AI for Social Impact Track.
-    </div>
-    <div class="paper-desc">
-      LLMs misapply retrieved zoning law unless the rules are executable.
-    </div>
-  </div>
-</div>
-
 <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
     <div><img src='images/capability-freshness.png' alt="One 600 ms wait in LIBERO, three rules for using the wait before a new action chunk takes over, and success against charged latency" width="100%"></div>
