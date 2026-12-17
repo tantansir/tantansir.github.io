@@ -243,6 +243,9 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <div class="paper-venue">
       22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
     </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/failure-has-a-footprint/">Project Page</a>
+    </div>
     <div class="paper-desc">
       Pedestrian access around a failed sidewalk robot depends on its residual mobility, sidewalk space, and institutional restoration; 28.0% of New York’s sidewalk network has no compliant stopping spot.
     </div>
