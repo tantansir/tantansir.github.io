@@ -467,11 +467,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="spatial highlight">
-  <div class='paper-box-image'>
-    <div><video class="paper-media" data-src="images/worldmodel.mp4" poster="images/worldmodel.png" muted loop playsinline preload="none" aria-label="Six PokeWorld episodes spanning the observability spectrum: low and high drag, light and heavy mass, soft and stiff contact"></video></div>
-  </div>
-  <div class='paper-box' data-tags="others">
+<div class='paper-box' data-tags="others">
   <div class='paper-box-image'>
     <div><img src='images/Pruning.png' alt="Token pruning calibration" width="100%"></div>
   </div>
@@ -492,9 +488,9 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="twins sensing">
+<div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
-    <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
+    <div><img src='images/world-before-words.png' alt="Three kinds of experience built from robot episodes, the developmental histories that order them, one network trained on all three, and two tests of grounded language" width="100%"></div>
   </div>
   <div class='paper-box-text'>
     <div class="paper-title">Learning the World Before Its Words Reduces the Language Needed for Grounding</div>
@@ -510,7 +506,11 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box-text'>
+<div class='paper-box paper-box--lead' data-tags="spatial highlight">
+  <div class='paper-box-image'>
+    <div><video class="paper-media" data-src="images/worldmodel.mp4" poster="images/worldmodel.png" muted loop playsinline preload="none" aria-label="Six PokeWorld episodes spanning the observability spectrum: low and high drag, light and heavy mass, soft and stiff contact"></video></div>
+  </div>
+  <div class='paper-box-text'>
     <div class="paper-title">What Can Latent World Models Know? Physical Information in Multimodal Predictive Representations</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
@@ -528,7 +528,11 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box-text'>
+<div class='paper-box' data-tags="twins sensing">
+  <div class='paper-box-image'>
+    <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
     <div class="paper-title">Seeing the City or Recognizing the Place? What Street-View Imagery Adds Beyond Existing Urban Data in VLM-Based Urban Sensing</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span>
@@ -634,10 +638,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <h3 class="pub-group__title">In Preparation</h3>
 
 <div class='paper-box' data-tags="spatial">
-  <div class='paper-box-image'>
-    <div><img src='images/world-before-words.png' alt="Three kinds of experience built from robot episodes, the developmental histories that order them, one network trained on all three, and two tests of grounded language" width="100%"></div>
-  </div>
-  <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
     <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
   </div>
