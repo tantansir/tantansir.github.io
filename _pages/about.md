@@ -73,7 +73,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class="news-scroll" markdown="1">
 
-- *2026.12*: 🎉 Our paper Failure Has a Footprint was accepted to the 22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
+- *2026.12*: 🎉 Our paper [Failure Has a Footprint](https://tantansir.github.io/failure-has-a-footprint/) was accepted to the 22nd ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027).
 - *2026.10*: 🎉 Received the NeurIPS 2026 Financial Assistance Award.
 - *2026.09*: 🎉 My paper [GeoFidelity-Bench](https://arxiv.org/abs/2606.23669) was accepted to the NeurIPS 2026 Evaluations and Datasets Track.
 - *2026.07*: 🎉 Our paper [CREG](https://arxiv.org/abs/2603.20475) was accepted by the 9th Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2026).
@@ -266,6 +266,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://arxiv.org/abs/2606.23669">arXiv</a>
+      <a class="paper-link" href="/assets/GeoFidelity-Bench_NeurIPS2026_poster.pdf">Poster</a>
     </div>
     <div class="paper-desc">
       A benchmark spanning 112 street blocks in 25 cities across six continents evaluates how closely generated street views match their target locations. Across six open-weight models, street and neighborhood names improve geographic fidelity, while adding raw GPS coordinates yields small, uneven gains. CLIP text-image alignment provides little information about block-level geographic fidelity.
@@ -650,7 +651,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/">Project Page</a>
-      <a class="paper-link" href="https://github.com/tantansir/llm-for-robot-control">GitHub</a>
+      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/From_Planner_to_Policy.pdf">PDF</a>
     </div>
     <div class="paper-desc">
       Organizes 221 systems from 2022 to 2026 by action interface and by how much of the robot’s motion the language model decides.
