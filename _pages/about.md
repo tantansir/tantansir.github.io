@@ -471,25 +471,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   <div class='paper-box-image'>
     <div><video class="paper-media" data-src="images/worldmodel.mp4" poster="images/worldmodel.png" muted loop playsinline preload="none" aria-label="Six PokeWorld episodes spanning the observability spectrum: low and high drag, light and heavy mass, soft and stiff contact"></video></div>
   </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">What Can Latent World Models Know? Physical Information in Multimodal Predictive Representations</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Under review at ICLR 2027.
-    </div>
-    <div class="paper-links">
-      <a class="paper-link" href="https://tantansir.github.io/latent-world-model-identifiability/">Project Page</a>
-      <a class="paper-link" href="https://arxiv.org/abs/2607.27017">arXiv</a>
-    </div>
-    <div class="paper-desc">
-      In PokeWorld, objects look identical but differ in mass, drag and contact stiffness. Prediction targets and horizons shape which physical quantities world-model latents encode; stiffness becomes decodable when touch is predicted, not when touch is only an input.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="others">
+  <div class='paper-box' data-tags="others">
   <div class='paper-box-image'>
     <div><img src='images/Pruning.png' alt="Token pruning calibration" width="100%"></div>
   </div>
@@ -515,6 +497,38 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
   </div>
   <div class='paper-box-text'>
+    <div class="paper-title">Learning the World Before Its Words Reduces the Language Needed for Grounding</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Under review at ACL 2027.
+    </div>
+    <div class="paper-desc">
+      Trains neural networks on real robot recordings and egocentric human video, varying only what they experience and when. World experience before words reduces the language needed for grounding severalfold, mostly for words naming objects and actions, and reading text after world experience removes this benefit by changing the learned representation.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box-text'>
+    <div class="paper-title">What Can Latent World Models Know? Physical Information in Multimodal Predictive Representations</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/latent-world-model-identifiability/">Project Page</a>
+      <a class="paper-link" href="https://arxiv.org/abs/2607.27017">arXiv</a>
+    </div>
+    <div class="paper-desc">
+      In PokeWorld, objects look identical but differ in mass, drag and contact stiffness. Prediction targets and horizons shape which physical quantities world-model latents encode; stiffness becomes decodable when touch is predicted, not when touch is only an input.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box-text'>
     <div class="paper-title">Seeing the City or Recognizing the Place? What Street-View Imagery Adds Beyond Existing Urban Data in VLM-Based Urban Sensing</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span>
@@ -623,21 +637,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   <div class='paper-box-image'>
     <div><img src='images/world-before-words.png' alt="Three kinds of experience built from robot episodes, the developmental histories that order them, one network trained on all three, and two tests of grounded language" width="100%"></div>
   </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Learning the world before its words reduces the language needed for grounding</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-desc">
-      Trains neural networks on real robot recordings and egocentric human video, varying only what they experience and when. World experience before words reduces the language needed for grounding severalfold, mostly for words naming objects and actions, and reading text after world experience removes this benefit by changing the learned representation.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="spatial">
+  <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
     <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
   </div>
