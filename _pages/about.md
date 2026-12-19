@@ -220,10 +220,10 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class="pub-filter" id="pubFilter" role="group" aria-label="Filter publications">
   <button type="button" class="pub-pill is-active" data-filter="highlight" aria-pressed="true">Highlight<span class="pub-pill__n"></span></button>
-  <button type="button" class="pub-pill" data-filter="robotic" aria-pressed="false">🤖 Robotic Urbanization<span class="pub-pill__n"></span></button>
-  <button type="button" class="pub-pill" data-filter="twins" aria-pressed="false">🏙️ Urban Digital Twins<span class="pub-pill__n"></span></button>
-  <button type="button" class="pub-pill" data-filter="sensing" aria-pressed="false">🎨 Spatiotemporal Analysis &amp; Social Sensing<span class="pub-pill__n"></span></button>
+  <button type="button" class="pub-pill" data-filter="robotic" aria-pressed="false">🤖 Urban Robotics &amp; Public Space<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="spatial" aria-pressed="false">🚀 Embodied AI (Spatial &amp; Physical Intelligence)<span class="pub-pill__n"></span></button>
+  <button type="button" class="pub-pill" data-filter="sensing" aria-pressed="false">🎨 Urban Perception &amp; Geospatial Computing<span class="pub-pill__n"></span></button>
+  <button type="button" class="pub-pill" data-filter="twins" aria-pressed="false">🏙️ Digital Twins &amp; Behavioral Simulation<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="others" aria-pressed="false">✦ AI Systems &amp; Multimodal Learning<span class="pub-pill__n"></span></button>
   <button type="button" class="pub-pill" data-filter="all" aria-pressed="false">All<span class="pub-pill__n"></span></button>
 </div>
@@ -274,7 +274,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="twins robotic highlight">
+<div class='paper-box paper-box--lead' data-tags="sensing robotic highlight">
   <div class='paper-box-image'>
     <div><img src='images/5.jpg' alt="UrbanVGGT" width="100%"></div>
   </div>
@@ -446,7 +446,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="robotic highlight">
+<div class='paper-box' data-tags="robotic twins highlight">
   <div class='paper-box-image'>
     <div><img src='images/popnavshift.png' alt="PopNavShift pipeline from persona records to pedestrian motion profiles, and matched replay of one encounter under three controllers" width="100%"></div>
   </div>
@@ -528,7 +528,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="twins sensing">
+<div class='paper-box' data-tags="sensing">
   <div class='paper-box-image'>
     <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
   </div>
@@ -549,7 +549,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="sensing twins">
+<div class='paper-box' data-tags="sensing">
   <div class='paper-box-image'>
     <div><img src='images/same-street-twice.png' alt="One Oakland Street View standpoint photographed over fifteen years, with model perception scores at each visit" width="100%"></div>
   </div>
@@ -677,7 +677,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="robotic highlight">
+<div class='paper-box paper-box--lead' data-tags="robotic twins highlight">
   <div class='paper-box-image'>
     <div><img src='images/roborow-framework.png' alt="RoboROW research framework: urban worlds and road users, executable right of way, and experiments and policy evidence" width="100%"></div>
   </div>
