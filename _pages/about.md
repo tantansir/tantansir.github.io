@@ -713,6 +713,42 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
+<div class='paper-box' data-tags="twins">
+  <div class='paper-box-image'>
+    <div><img src='images/crowdresponse-bench.jpg' alt="Measurement sites of the crowd experiments in ten countries, and recorded trajectories before and after one intervention from each of five intervention families" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">CrowdResponse-Bench: A Benchmark for Predicting Human Crowd Responses to Physical Interventions</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Manuscript in preparation.
+    </div>
+    <div class="paper-desc">
+      A benchmark whose ground truth is the measured effect of physical interventions on real crowds, such as a wider door or more people, built from 2,280 runs of controlled experiments in ten countries. Across six mechanistic and nine learned simulators, the model with the lower displacement error predicts responses better in fewer than half of the cases, while the median of several simulators beats every single one.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="others">
+  <div class='paper-box-image'>
+    <div><img src='images/quasi-experiments.png' alt="One QuasiBench task, from a table with outcomes withheld and an archive of official records to the discovered NOx rule, the states it exposed, and the verified estimate" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Learning to Discover Quasi-Experiments from Observational Data</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Manuscript in preparation.
+    </div>
+    <div class="paper-desc">
+      QuasiBench gives an agent an unfamiliar table and an archive of official records, and the agent must find a rule that creates a usable comparison or report that none exists. A program checks every design against recorded institutional facts without looking at outcomes. Snow, trained on worlds derived from 5,734 published studies, reaches 25.3% (8B) and 43.5% (14B) twin accuracy on studies published after its training data, where its untrained backbones solve almost none.
+    </div>
+  </div>
+</div>
+
 </div>
 
 <div class="pub-group">
