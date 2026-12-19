@@ -505,7 +505,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at ACL 2027.
     </div>
     <div class="paper-desc">
-      Trains neural networks on real robot recordings and egocentric human video, varying only what they experience and when. World experience before words reduces the language needed for grounding severalfold, mostly for words naming objects and actions, and reading text after world experience removes this benefit by changing the learned representation.
+      Trains one Transformer on real robot recordings and egocentric human video, varying only what it experiences and when. World experience before paired language cuts the paired data needed for the same grounding two- to sixfold on three datasets, and a text phase placed after world experience removes this benefit.
     </div>
   </div>
 </div>
