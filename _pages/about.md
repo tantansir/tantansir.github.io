@@ -245,6 +245,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://tantansir.github.io/failure-has-a-footprint/">Project Page</a>
+      <a class="paper-link" href="https://arxiv.org/abs/2612.29962">arXiv</a>
     </div>
     <div class="paper-desc">
       Pedestrian access around a failed sidewalk robot depends on its residual mobility, sidewalk space, and institutional restoration; 28.0% of New York’s sidewalk network has no compliant stopping spot.
