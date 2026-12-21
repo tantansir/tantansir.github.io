@@ -812,9 +812,19 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <span>AAAI Conference on Artificial Intelligence (AAAI)</span>
   </li>
   <li>
+    <span class="service-year">2027</span>
+    <span>The ACM Web Conference (WWW)</span>
+  </li>
+  <li>
     <span class="service-year">2026</span>
     <span>Conference on Neural Information Processing Systems (NeurIPS)</span>
   </li>
+</ul>
+
+## Journal Reviewing
+
+<ul class="service-list">
+  <li style="display: block;">Sustainable Cities and Society</li>
 </ul>
 
 # 📫 Contact
