@@ -453,7 +453,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     <div><img src='images/popnavshift.png' alt="PopNavShift pipeline from persona records to pedestrian motion profiles, and matched replay of one encounter under three controllers" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">PopNavShift: Stress-Testing Social Navigation Strategies under Population Shift</div>
+    <div class="paper-title">PopNavShift: Stress-Testing Social Navigation under Behavioral Population Shift</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
