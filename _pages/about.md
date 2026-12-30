@@ -504,7 +504,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at ACL 2027.
     </div>
     <div class="paper-desc">
-      Trains one Transformer on real robot recordings and egocentric human video, varying only what it experiences and when. World experience before paired language cuts the paired data needed for the same grounding two- to sixfold on three datasets, and a text phase placed after world experience removes this benefit.
+      Trains one Transformer, varying only what it experiences and when. World experience before paired language cuts the paired data needed for the same grounding two- to sixfold on robot and egocentric recordings and six- to thirteenfold on captioned images. Later text-only training erodes this gain, and preserving the world representation largely prevents that.
     </div>
   </div>
 </div>
@@ -617,7 +617,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
-    <div><img src='images/equisd.png' alt="Rescaling the supplied world reference, response slopes across eight vision-language models, and training on the scale symmetry" width="100%"></div>
+    <div><img src='images/equisd.png' alt="Rescaling the reference in a question, response slopes of eight vision-language models, and the response of a 3B model before and after EquiSD" width="100%"></div>
   </div>
   <div class='paper-box-text'>
     <div class="paper-title">Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning</div>
@@ -631,7 +631,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <a class="paper-link" href="https://arxiv.org/abs/2609.00658">arXiv</a>
     </div>
     <div class="paper-desc">
-      VLMs underuse a given scale; label-free EquiSD mostly corrects this.
+      VLMs underuse a given scale; EquiSD adds 14 to 20 points of accuracy.
     </div>
   </div>
 </div>
@@ -664,10 +664,10 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
-    <div><img src='images/icl-physics.png' alt="A push demonstration with its action, goal and outcome, interventions that change the outcome or move the goal, and the responses of trained policies" width="100%"></div>
+    <div><img src='images/icl-physics.png' alt="A successful push demonstration, interventions that change its outcome or move its goal, and the strategies that policies learn from different training demonstrations" width="100%"></div>
   </div>
   <div class='paper-box-text'>
-    <div class="paper-title">Do Embodied In-Context Learners Infer Physics from Demonstrations?</div>
+    <div class="paper-title">What Physics Do Embodied In-Context Learners Infer from Demonstrations?</div>
     <div class="paper-authors">
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
@@ -675,7 +675,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      Policies copy demonstrated actions unless trained on other goals.
+      With imperfect demonstrations in training, policies learn to infer hidden parameters from outcomes, but they still assume a familiar law of motion.
     </div>
   </div>
 </div>
@@ -718,7 +718,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class='paper-box' data-tags="twins">
   <div class='paper-box-image'>
-    <div><img src='images/crowdresponse-bench.jpg' alt="Measurement sites of the crowd experiments in ten countries, and recorded trajectories before and after one intervention from each of five intervention families" width="100%"></div>
+    <div><img src='images/crowdresponse-bench.jpg' alt="Measurement sites in ten countries, predicted against measured responses, and recorded trajectories before and after one intervention from each of five families" width="100%"></div>
   </div>
   <div class='paper-box-text'>
     <div class="paper-title">CrowdResponse-Bench: A Benchmark for Predicting Human Crowd Responses to Physical Interventions</div>
@@ -729,14 +729,14 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      A benchmark whose ground truth is the measured effect of physical interventions on real crowds, such as a wider door or more people, built from 2,280 runs of controlled experiments in ten countries. Across six mechanistic and nine learned simulators, the model with the lower displacement error predicts responses better in fewer than half of the cases, while the median of several simulators beats every single one.
+      Compares predicted with measured effects of physical interventions on real crowds across 2,569 pairs of conditions from ten countries. Simulators with similar forecast accuracy can disagree even on whether a change improves or worsens crowd flow. Averaging a simple regression with an ensemble updated on past measurements cuts response error from 0.72 to 0.59.
     </div>
   </div>
 </div>
 
 <div class='paper-box' data-tags="others">
   <div class='paper-box-image'>
-    <div><img src='images/quasi-experiments.png' alt="One QuasiBench task, from a table with outcomes withheld and an archive of official records to the discovered NOx rule, the states it exposed, and the verified estimate" width="100%"></div>
+    <div><img src='images/quasi-experiments.png' alt="One QuasiBench task, from a table with outcomes withheld and an archive of official records to the discovered cigarette tax rule, the states it exposed, and the verified estimate" width="100%"></div>
   </div>
   <div class='paper-box-text'>
     <div class="paper-title">Learning to Discover Quasi-Experiments from Observational Data</div>
@@ -747,7 +747,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Manuscript in preparation.
     </div>
     <div class="paper-desc">
-      QuasiBench gives an agent an unfamiliar table and an archive of official records, and the agent must find a rule that creates a usable comparison or report that none exists. A program checks every design against recorded institutional facts without looking at outcomes. Snow, trained on worlds derived from 5,734 published studies, reaches 25.3% (8B) and 43.5% (14B) twin accuracy on studies published after its training data, where its untrained backbones solve almost none.
+      QuasiBench asks agents to find, in official records, a rule that creates a usable comparison in an unfamiliar table. Training on twin tasks doubles a 14B agent’s discovery on held-out US tables, from 8.5% to 17.3%.
     </div>
   </div>
 </div>
