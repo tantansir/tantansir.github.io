@@ -299,7 +299,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="sensing">
+<div class='paper-box' data-tags="sensing">
   <div class='paper-box-image'>
     <div><img src='images/4.png' alt="STALS" width="100%"></div>
   </div>
@@ -366,7 +366,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="spatial highlight">
+<div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
     <div><img src='images/CREG.png' alt="CREG" width="100%"></div>
   </div>
@@ -448,7 +448,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="robotic twins highlight">
+<div class='paper-box paper-box--lead' data-tags="robotic twins highlight">
   <div class='paper-box-image'>
     <div><img src='images/popnavshift.png' alt="PopNavShift pipeline from persona records to pedestrian motion profiles, and matched replay of one encounter under three controllers" width="100%"></div>
   </div>
@@ -491,7 +491,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box' data-tags="spatial">
+<div class='paper-box paper-box--lead' data-tags="spatial highlight">
   <div class='paper-box-image'>
     <div><img src='images/world-before-words.png' alt="Three kinds of experience built from robot episodes, the developmental histories that order them, one network trained on all three, and two tests of grounded language" width="100%"></div>
   </div>
@@ -519,7 +519,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Preprint.
+      Under review at ICML 2027.
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://tantansir.github.io/latent-world-model-identifiability/">Project Page</a>
@@ -680,7 +680,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
-<div class='paper-box paper-box--lead' data-tags="robotic twins highlight">
+<div class='paper-box' data-tags="robotic twins">
   <div class='paper-box-image'>
     <div><img src='images/roborow-framework.png' alt="RoboROW research framework: urban worlds and road users, executable right of way, and experiments and policy evidence" width="100%"></div>
   </div>
