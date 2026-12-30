@@ -266,6 +266,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       NeurIPS 2026 Evaluations and Datasets Track.
     </div>
     <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/geofidelity-bench-release/">Project Page</a>
       <a class="paper-link" href="https://arxiv.org/abs/2606.23669">arXiv</a>
       <a class="paper-link" href="/assets/GeoFidelity-Bench_NeurIPS2026_poster.pdf">Poster</a>
     </div>
@@ -460,6 +461,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       Under review at ICRA 2027.
     </div>
     <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/PopNavShift/">Project Page</a>
       <a class="paper-link" href="https://arxiv.org/abs/2609.21838">arXiv</a>
     </div>
     <div class="paper-desc">
