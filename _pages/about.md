@@ -509,6 +509,27 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/equisd.png' alt="Rescaling the reference in a question, response slopes of eight vision-language models, and the response of a 3B model before and after EquiSD" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Under review at IJCAI 2027.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://arxiv.org/abs/2609.00658">arXiv</a>
+    </div>
+    <div class="paper-desc">
+      VLMs underuse a given scale; EquiSD adds 14 to 20 points of accuracy.
+    </div>
+  </div>
+</div>
+
 <div class='paper-box paper-box--lead' data-tags="spatial highlight">
   <div class='paper-box-image'>
     <div><video class="paper-media" data-src="images/worldmodel.mp4" poster="images/worldmodel.png" muted loop playsinline preload="none" aria-label="Six PokeWorld episodes spanning the observability spectrum: low and high drag, light and heavy mass, soft and stiff contact"></video></div>
@@ -611,27 +632,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
     </div>
     <div class="paper-desc">
       Compares seventeen feature spaces with EEG recorded while 63 adults viewed 56 Berlin street scenes. Pretrained embeddings predict held-out appraisal ratings well, yet predictive accuracy and neural alignment are not reliably related across models, and an oriented-edge-energy descriptor reaches the level of most pretrained models.
-    </div>
-  </div>
-</div>
-
-<div class='paper-box' data-tags="spatial">
-  <div class='paper-box-image'>
-    <div><img src='images/equisd.png' alt="Rescaling the reference in a question, response slopes of eight vision-language models, and the response of a 3B model before and after EquiSD" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Preprint.
-    </div>
-    <div class="paper-links">
-      <a class="paper-link" href="https://arxiv.org/abs/2609.00658">arXiv</a>
-    </div>
-    <div class="paper-desc">
-      VLMs underuse a given scale; EquiSD adds 14 to 20 points of accuracy.
     </div>
   </div>
 </div>
