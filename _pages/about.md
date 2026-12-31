@@ -519,7 +519,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
       <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
-      Under review at ICML 2027.
+      Preprint.
     </div>
     <div class="paper-links">
       <a class="paper-link" href="https://tantansir.github.io/latent-world-model-identifiability/">Project Page</a>
