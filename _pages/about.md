@@ -554,6 +554,50 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
+    <div><img src='images/policy-golf.png' alt="Policy Golf: one Python program of 340 bytes reaches 98.1% mean success on the 14 tasks of OnTimeBench, against 82.1% for the best published network" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">Policy Golf: How Many Bytes Does Robotic Intelligence Need?</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/policy-golf/">Project Page</a>
+      <a class="paper-link" href="https://tantansir.github.io/policy-golf/paper/policy-golf.pdf">PDF</a>
+      <a class="paper-link" href="https://github.com/tantansir/policy-golf">GitHub</a>
+    </div>
+    <div class="paper-desc">
+      Measures how much control logic a robot task needs by the smallest Python program that solves it. Each of 100 simulated tasks takes 20 to 360 bytes, and one program of 302 bytes solves all 50 Meta-World tasks.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/icl-physics.png' alt="A successful push demonstration, interventions that change its outcome or move its goal, and the strategies that policies learn from different training demonstrations" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">What Physics Do Embodied In-Context Learners Infer from Demonstrations?</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://arxiv.org/abs/2612.42983">arXiv</a>
+    </div>
+    <div class="paper-desc">
+      With imperfect demonstrations in training, policies learn to infer hidden parameters from outcomes, but they still assume a familiar law of motion.
+    </div>
+  </div>
+</div>
+
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
     <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
   </div>
   <div class='paper-box-text'>
@@ -662,24 +706,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 <div class="pub-group">
 <h3 class="pub-group__title">In Preparation</h3>
 
-<div class='paper-box' data-tags="spatial">
-  <div class='paper-box-image'>
-    <div><img src='images/icl-physics.png' alt="A successful push demonstration, interventions that change its outcome or move its goal, and the strategies that policies learn from different training demonstrations" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">What Physics Do Embodied In-Context Learners Infer from Demonstrations?</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-desc">
-      With imperfect demonstrations in training, policies learn to infer hidden parameters from outcomes, but they still assume a familiar law of motion.
-    </div>
-  </div>
-</div>
-
 <div class='paper-box' data-tags="robotic twins">
   <div class='paper-box-image'>
     <div><img src='images/roborow-framework.png' alt="RoboROW research framework: urban worlds and road users, executable right of way, and experiments and policy evidence" width="100%"></div>
@@ -705,7 +731,7 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   <div class='paper-box-text'>
     <div class="paper-title">Legal Classification and the Morphological Selectivity of Delivery Robot Deployment: Comparing China and the United States</div>
     <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span>
+      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
     </div>
     <div class="paper-venue">
       Manuscript in preparation.
