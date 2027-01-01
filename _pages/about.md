@@ -552,6 +552,28 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
   </div>
 </div>
 
+<div class='paper-box' data-tags="spatial">
+  <div class='paper-box-image'>
+    <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class="paper-title">From Planner to Policy: A Survey of Large Language Models for Robot Control</div>
+    <div class="paper-authors">
+      <span class="author-self">Kaizhen Tan</span>
+    </div>
+    <div class="paper-venue">
+      Preprint.
+    </div>
+    <div class="paper-links">
+      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/">Project Page</a>
+      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/From_Planner_to_Policy.pdf">PDF</a>
+    </div>
+    <div class="paper-desc">
+      Organizes 221 systems from 2022 to 2026 by action interface and by how much of the robot’s motion the language model decides.
+    </div>
+  </div>
+</div>
+
 <div class='paper-box' data-tags="sensing">
   <div class='paper-box-image'>
     <div><img src='images/seeing-the-city.png' alt="Study design comparing street-view imagery with existing urban data across paired source conditions" width="100%"></div>
@@ -639,28 +661,6 @@ My research sits at the intersection of <b>Urban Science</b> and <b>Embodied AI<
 
 <div class="pub-group">
 <h3 class="pub-group__title">In Preparation</h3>
-
-<div class='paper-box' data-tags="spatial">
-  <div class='paper-box-image'>
-    <div><img src='images/planner-to-policy.png' alt="Interfaces through which a language model commands a robot, ordered by control authority from task plans to direct actions, with interfaces of indirect influence below" width="100%"></div>
-  </div>
-  <div class='paper-box-text'>
-    <div class="paper-title">From Planner to Policy: A Survey of Large Language Models for Robot Control</div>
-    <div class="paper-authors">
-      <span class="author-self">Kaizhen Tan</span><span class="author-other">, et al.</span>
-    </div>
-    <div class="paper-venue">
-      Manuscript in preparation.
-    </div>
-    <div class="paper-links">
-      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/">Project Page</a>
-      <a class="paper-link" href="https://tantansir.github.io/llm-for-robot-control/From_Planner_to_Policy.pdf">PDF</a>
-    </div>
-    <div class="paper-desc">
-      Organizes 221 systems from 2022 to 2026 by action interface and by how much of the robot’s motion the language model decides.
-    </div>
-  </div>
-</div>
 
 <div class='paper-box' data-tags="spatial">
   <div class='paper-box-image'>
